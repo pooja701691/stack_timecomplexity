@@ -1,0 +1,54 @@
+{
+  
+  "name": "stackandrecu",
+
+  "displayName": "Stack & Recursion flex",
+    "publisher": "PoojaJaiswal",
+
+  "description": "Visualize recursion stack and time complexity.",
+
+  "version": "0.0.1",
+
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+
+  "categories": [
+    "Other"
+  ],
+
+  "repository": {
+    "type": "git",
+    "url": "http://github.com/pooja701691/stack_timecomplexity"
+  },
+
+  "activationEvents": [
+    "onCommand:stackandrecursion.start"
+  ],
+
+  "main": "./extension.js",
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "stackandrecursion.start",
+        "title": "Start Recursion Visualizer"
+      }
+    ]
+  },
+
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+
+  "devDependencies": {
+    "@types/vscode": "^1.70.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
